@@ -1,4 +1,4 @@
-# SaaS Subscription Management Platform 🚀
+# SaaS Subscription Management Platform 
 
 A full-stack SaaS Subscription Management Platform built using Next.js, Node.js, Express, and PostgreSQL.
 
@@ -29,6 +29,14 @@ npx nodemon server.js
 cd client
 npm run dev
 ```
+
+## 📸 Project Screenshots
+
+### 🔹 Registration Page
+![Register](images/register.png)
+
+### 🔹 Database
+![Database](images/Database.png)
 
 ## 🌐 Local URLs
 Frontend:
